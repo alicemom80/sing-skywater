@@ -1,5 +1,5 @@
 // 한 번 열면 인터넷 없이도 열리도록 파일을 저장해 두는 서비스 워커
-const CACHE = 'eng-skywater-v4';
+const CACHE = 'eng-skywater-v5';
 const CACHE_PREFIX = 'eng-skywater-';   // 같은 주소의 다른 앱 캐시는 건드리지 않는다
 const FILES = [
   './', 'index.html', 'manifest.json', 'css/style.css', 'fonts/Jua.woff2', 'libs/confetti.js',
@@ -13,7 +13,7 @@ const FILES = [
   'images/cablecar.webp', 'images/canoe.webp',
  
  
-  'images/elephant.webp', 'images/rabbit-sleepy.webp', 'images/ferry.webp',
+  'images/elephant.webp', 'images/rabbit-sleepy.webp', 'images/ui/back.webp', 'images/ui/home.webp', 'images/ui/play.webp', 'images/ui/settings.webp', 'images/ui/speaker.webp', 'images/ui/star.webp', 'images/ferry.webp',
   'images/fishingpole.webp', 'images/flyingsaucer.webp',
   'images/girl.webp', 'images/goggles.webp',
   'images/helicopter.webp', 'images/ice.webp',
